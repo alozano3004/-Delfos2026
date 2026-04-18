@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delfos - Soluciones Informáticas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <img src="LOGODELFOS.PNG" alt="Logo Delfos" class="nav-logo">
+                <span class="logo-text">DELFOS</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#soluciones">Catálogos</a></li>
+                <li><a href="#clientes">Clientes</a></li>
+                <li><a href="https://wa.me/51916629126" class="nav-cta">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <a href="https://wa.me/51916629126?text=Deseo%20solicitar%20una%20demo" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i><span>Solicite su Demo</span>
+    </a>
+
+    <header id="inicio" class="slider-container">
+        <div class="slider">
+            <div class="slide active"><img src="DELFOSBI.PNG" alt="Delfos BI"></div>
+            <div class="slide"><img src="DELFOSDISTRIBUCION.PNG" alt="Delfos Distribución"></div>
+            <div class="slide"><img src="DELFOSEXTRACTOR.PNG" alt="Delfos Extractor"></div>
+            <div class="slide"><img src="DELFOSINBOXBI.PNG" alt="Delfos Inbox BI"></div>
+            <div class="slide"><img src="DELFOYAPES.PNG" alt="Delfos Yapes"></div>
+        </div>
+        <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="next" onclick="moveSlide(1)">&#10095;</button>
+        <div class="dots-container">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+        </div>
+    </header>
+<section id="beneficios" class="benefits-section">
+    <div class="container">
+
+        <div class="section-header">
+            <h2 class="section-title">¿Por qué elegir Delfos?</h2>
+            <p class="section-subtitle">
+                Tecnología que transforma datos en decisiones estratégicas.
+            </p>
+        </div>
+
+        <!-- BENEFICIOS PRINCIPALES -->
+       <div class="benefits-grid">
+
+    <div class="benefit-card pro">
+        <img src="img/velocidad.png" class="benefit-img" alt="">
+        <div class="icon-box"><i class="fas fa-bolt"></i></div>
+        <h4>Máxima Velocidad</h4>
+        <p>Procesos automatizados que reducen tiempos operativos.</p>
+    </div>
+
+    <div class="benefit-card pro">
+        <img src="img/precision.png" class="benefit-img" alt="">
+        <div class="icon-box"><i class="fas fa-fingerprint"></i></div>
+        <h4>Precisión Total</h4>
+        <p>Elimine errores y tenga control absoluto de su data.</p>
+    </div>
+
+    <div class="benefit-card pro">
+        <img src="img/analisis.png" class="benefit-img" alt="">
+        <div class="icon-box"><i class="fas fa-chart-line"></i></div>
+        <h4>Decisiones Inteligentes</h4>
+        <p>Visualice KPIs en tiempo real con dashboards dinámicos.</p>
+    </div>
+
+</div>
+        <!-- NUEVA SECCIÓN DINÁMICA -->
+        <div class="why-delfos">
+
+            <div class="why-left">
+                <h3>¿Qué nos diferencia?</h3>
+
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Integración con ERP, Excel, APIs</li>
+                    <li><i class="fas fa-check-circle"></i> Automatización de procesos</li>
+                    <li><i class="fas fa-check-circle"></i> Reportes en tiempo real</li>
+                    <li><i class="fas fa-check-circle"></i> Escalable para cualquier empresa</li>
+                    <li><i class="fas fa-check-circle"></i> Implementación rápida</li>
+                </ul>
+
+            </div>
+
+            <div class="why-right">
+                <div class="highlight-box">
+                    <h3>Resultados Reales</h3>
+                    <p>Empresas han incrementado su productividad y control de información usando Delfos.</p>
+                    <div class="stats">
+                        <div><h2>+80%</h2><span>Eficiencia</span></div>
+                        <div><h2>-60%</h2><span>Tiempo</span></div>
+                        <div><h2>100%</h2><span>Control</span></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+    
+    <section id="soluciones" class="tech-bg">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Nuestros Catálogos</h2>
+        <div class="products-grid">
+
+    <div class="product-card">
+        <i class="fas fa-chart-line"></i>
+        <h3>Delfos BI</h3>
+        <a href="PDFS/DELFOSBI.pdf" target="_blank" class="btn-card">Ver PDF</a>
+    </div>
+
+    <div class="product-card">
+        <i class="fas fa-database"></i>
+        <h3>Extractor ERP</h3>
+        <a href="PDFS/DELFOSEXTRACTOR.pdf" target="_blank" class="btn-card">Ver PDF</a>
+    </div>
+
+    <div class="product-card">
+        <i class="fas fa-envelope"></i>
+        <h3>Inbox BI</h3>
+        <a href="PDFS/DelfosInboxBI.pdf" target="_blank" class="btn-card">Ver PDF</a>
+    </div>
+
+    <div class="product-card">
+        <i class="fas fa-check-double"></i>
+        <h3>Voucheck</h3>
+        <a href="PDFS/DELFOSVOUCHEK.pdf" target="_blank" class="btn-card">Ver PDF</a>
+    </div>
+
+    <div class="product-card">
+        <i class="fas fa-map-marked-alt"></i>
+        <h3>Distribución</h3>
+        <a href="PDFS/DelfosDistribucion.pdf" target="_blank" class="btn-card">Ver PDF</a>
+    </div>
+
+</div> 
+        
+        
+        </div>
+    </section>
+
+    <section id="clientes" class="clients-section">
+        <div class="container">
+            <h2 class="section-title">Empresas que confían en nosotros</h2>
+            <div class="image-box"><img src="CLIENTESDELFOS.PNG" alt="Clientes Delfos" class="img-fluid"></div>
+            <h2 class="section-title" style="margin-top: 60px;">Soluciones Multimarca</h2>
+            <p class="section-subtitle">Extractores compatibles con sistemas líderes.</p>
+            <div class="image-box"><img src="MARCASDEEXTRACTORES.PNG" alt="Marcas Compatibles" class="img-fluid"></div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+    <div class="container footer-content">
+        <div class="footer-section about">
+            <img src="LOGODELFOS.PNG" alt="Delfos Logo" class="footer-logo">
+            <h4>Delfos - Soluciones Informáticas</h4>
+            <p>Especialistas en la extracción de datos de <strong>ERP (como Chess ERP)</strong> y automatización para la distribución masiva en Perú.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/delfos.solucion" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://wa.me/51916629126" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-section links">
+            <h4>Nuestras Soluciones</h4>
+            <ul>
+                <li><a href="#soluciones"><i class="fas fa-chevron-right"></i> Business Intelligence</a></li>
+                <li><a href="#soluciones"><i class="fas fa-chevron-right"></i> Extractor de Datos ERP</a></li>
+                <li><a href="#soluciones"><i class="fas fa-chevron-right"></i> Gestión de Distribución</a></li>
+                <li><a href="#soluciones"><i class="fas fa-chevron-right"></i> Automatización Excel/APIs</a></li>                
+            </ul>
+        </div>
+
+        <div class="footer-section contact">
+            <h4>Canales de Atención</h4>
+            <p><i class="fas fa-phone-alt"></i> <strong>WhatsApp:</strong> 916629126</p>
+            <p><i class="fas fa-envelope"></i> <strong>Email:</strong> alozano3004@gmail.com</p>
+            <p><i class="fas fa-clock"></i> <strong>Horario:</strong> Lun - Vie: 9am - 6pm</p>
+            <p><i class="fas fa-map-marker-alt"></i> <strong>Sede:</strong> Lima, Perú</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container">
+            <p>&copy; 2026 Delfos Soluciones Informáticas - Todos los derechos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+    <script>
+        let slideIndex = 0;
+        const slides = document.querySelectorAll('.slide'), dots = document.querySelectorAll('.dot');
+        function showSlides(n) {
+            slideIndex = (n >= slides.length) ? 0 : (n < 0) ? slides.length - 1 : n;
+            slides.forEach(s => s.classList.remove('active'));
+            dots.forEach(d => d.classList.remove('active'));
+            slides[slideIndex].classList.add('active');
+            dots[slideIndex].classList.add('active');
+        }
+        function moveSlide(n) { showSlides(slideIndex + n); }
+        function currentSlide(n) { showSlides(n); }
+        setInterval(() => moveSlide(1), 5000);
+    </script>
+</body>
+</html>
